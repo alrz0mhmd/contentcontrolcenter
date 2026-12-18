@@ -1,0 +1,18 @@
+# Built artifacts
+*.iml
+.gradle/
+/build/
+/*/build/
+.kotlin/
+
+# Local & IDE configuration
+/local.properties
+/.idea/
+.DS_Store
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated backups & scratch files
+/backups/
+/.artifacts/
